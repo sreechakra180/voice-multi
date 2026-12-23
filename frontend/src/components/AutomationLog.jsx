@@ -12,6 +12,9 @@ export default function AutomationLog({ logs }) {
           <pre style={{ background: "#000", padding: "10px" }}>
             {JSON.stringify(log.jsonScript, null, 2)}
           </pre>
+          {log.jsonScript.url && (
+            <a href={log.jsonScript.url} target="_blank" rel="noreferrer">Open link</a>
+          )}
         </div>
       ))}
     </div>

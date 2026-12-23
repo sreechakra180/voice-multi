@@ -16,19 +16,27 @@ export default function VoiceControl({ onCommand }) {
     SpeechRecognition.stopListening();
   };
 
+  const [typed, setTyped] = useState("");
+
   const processCommand = () => {
-    const jsonScript = processVoiceCommand(transcript);
-    onCommand(transcript, jsonScript);
+    const command = typed.trim() || transcript;
+    if (!command) return;
+    onCommand(command, processVoiceCommand(command));
+    setTyped("");
     resetTranscript();
   };
-
-  if (!SpeechRecognition.browserSupportsSpeechRecognition()) {
-    return <p>Your browser does not support speech recognition.</p>;
-  }
 
   return (
     <div style={{ padding: "20px", textAlign: "center" }}>
       <p>🎯 {transcript || "Speak your command..."}</p>
+      <input
+        style={{ width: "min(420px, 90%)", padding: "10px", marginBottom: "12px" }}
+        placeholder="Or type a command, e.g. search youtube for flask tutorial"
+        aria-label="Type a command"
+        value={typed}
+        onChange={(e) => setTyped(e.target.value)}
+        onKeyDown={(e) => e.key === "Enter" && processCommand()}
+      />
       <div>
         {!listening ? (
           <button onClick={startListening}>Start Listening</button>
