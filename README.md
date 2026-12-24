@@ -5,7 +5,7 @@ Turns a spoken or typed command into a clear action, such as opening a search.
 <!-- demo:start -->
 [![Watch the demo of Voice Multi Automation](https://sreechakra180.github.io/project-videos/voice-multi/thumb.jpg)](https://sreechakra180.github.io/project-videos/voice-multi/)
 
-**[Watch the video](https://sreechakra180.github.io/project-videos/voice-multi/)** (3:05, AI voice) · **[MP4 file](https://sreechakra180.github.io/project-videos/voice-multi/video.mp4)** · [Architecture](./ARCHITECTURE.md) · [Narration script](./DEMO_SCRIPT.md)
+**[Watch the video](https://sreechakra180.github.io/project-videos/voice-multi/)** (3:05, AI voice) · [Google Drive](https://drive.google.com/file/d/1xeS-fwopsOLDOyrSrsW0LeuZ7yl6DyZG/view) · **[MP4 file](https://sreechakra180.github.io/project-videos/voice-multi/video.mp4)** · [Architecture](./ARCHITECTURE.md) · [Narration script](./DEMO_SCRIPT.md)
 
 **Status:** Completed - live tested with typed commands
 <!-- demo:end -->
